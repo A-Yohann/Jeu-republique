@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Jeu du Pendu – Guillotine</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Jeu des valeurs de la République</h1>
+
+<div id="question"></div>
+
+<div id="guillotine-container">
+    <!-- Structure guillotine -->
+    <div class="guil base"></div>
+    <div class="guil montant gauche"></div>
+    <div class="guil montant droit"></div>
+    <div class="guil traverse"></div>
+
+    <!-- Lame épée (invisible au début) -->
+    <div class="guil lame"></div>
+
+    <!-- Panier avec tête emoji -->
+    <div class="guil panier"><span id="tete">😄</span></div>
+
+    <!-- Tache de sang -->
+    <div id="sang"></div>
+</div>
+
+<div id="mot"></div>
+<div>Erreurs : <span id="erreurs">0</span> / 6</div>
+<div id="message"></div>
+<div id="clavier"></div>
+<button onclick="nouvellePartie()">Nouvelle partie</button>
+
+<script src="script.js"></script>
+</body>
+</html>

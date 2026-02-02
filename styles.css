@@ -1,0 +1,126 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1a1a1a;
+    color: #eee;
+    text-align: center;
+    padding: 40px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 2em;
+    color: #f7f7f7;
+    text-shadow: 2px 2px 4px #000;
+}
+
+#question {
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+#mot {
+    font-size: 40px;
+    letter-spacing: 15px;
+    margin: 20px 0;
+    color: #fff;
+}
+
+#message {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.gagne { color: #27ae60; }
+.perdu { color: #c0392b; }
+
+#guillotine-container {
+    position: relative;
+    width: 220px;
+    height: 280px;
+    margin: 20px auto;
+}
+
+.guil {
+    position: absolute;
+}
+
+/* Bois */
+.base { width: 180px; height: 15px; bottom: 0; left: 20px; background: #654321; border-radius: 4px; }
+.montant.gauche, .montant.droit { width: 15px; height: 220px; bottom: 15px; background: #654321; border-radius: 4px; }
+.montant.gauche { left: 40px; }
+.montant.droit { right: 40px; }
+.traverse { width: 140px; height: 15px; top: 30px; left: 40px; background: #654321; border-radius: 4px; }
+
+/* Lame épée */
+.lame {
+    display: none; /* invisible au début */
+    width: 12px;
+    height: 80px;
+    background: linear-gradient(180deg, silver, gray);
+    top: 10px; 
+    left: 104px;
+    border-radius: 4px;
+    box-shadow: 0 0 5px #fff inset;
+    position: absolute;
+    transition: top 1s ease-in;
+}
+
+/* Panier et tête emoji */
+.panier {
+    width: 60px;
+    height: 30px;
+    border: 4px solid #444;
+    background: #222;
+    bottom: 15px;
+    left: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+    box-shadow: 0 0 5px #000 inset;
+}
+
+#tete { font-size: 28px; }
+
+/* Sang sous la tête */
+#sang {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background: radial-gradient(circle at 50% 50%, #f00 60%, darkred 100%);
+    border-radius: 50%;
+    top: 230px; 
+    left: 95px;
+    display: none;
+    animation: gouttes 1s linear infinite;
+}
+
+@keyframes gouttes {
+    0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+    50% { transform: translateY(15px) rotate(0deg); opacity: 0.7; }
+    100% { transform: translateY(0) rotate(0deg); opacity: 1; }
+}
+
+/* Clavier */
+#clavier button {
+    margin: 3px;
+    padding: 10px 14px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 4px;
+    background-color: #333;
+    color: #fff;
+    border: 1px solid #555;
+    transition: 0.2s;
+}
+
+#clavier button:hover:not(:disabled) {
+    background-color: #555;
+}
+
+#clavier button:disabled {
+    background-color: #555;
+    cursor: default;
+    color: #888;
+}
